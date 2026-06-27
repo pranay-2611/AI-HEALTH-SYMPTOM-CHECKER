@@ -1,0 +1,11 @@
+disease,symptoms,precaution_1,precaution_2,precaution_3
+Flu,"fever,cough,headache,body pain,tiredness",Drink fluids,Take rest,Consult doctor if severe
+Common Cold,"sneezing,cough,runny nose,sore throat",Drink warm water,Take steam,Rest well
+Migraine,"headache,nausea,light sensitivity,vomiting",Rest in dark room,Avoid loud sound,Consult neurologist
+Food Poisoning,"vomiting,diarrhea,stomach pain,fever",Drink ORS,Avoid spicy food,Visit doctor if dehydration
+Malaria,"fever,chills,sweating,headache",Blood test,Take prescribed medicine,Prevent mosquito bites
+Dengue,"high fever,joint pain,rash,headache",Drink fluids,Check platelet count,Consult doctor immediately
+COVID-19,"fever,cough,tiredness,loss of smell,sore throat",Isolate yourself,Drink fluids,Consult doctor
+Allergy,"sneezing,itching,rash,runny nose",Avoid allergens,Use prescribed medicine,Consult doctor
+Asthma,"breathing difficulty,wheezing,cough,chest tightness",Use inhaler,Avoid dust,Consult doctor
+Typhoid,"fever,weakness,stomach pain,headache",Drink clean water,Take prescribed medicine,Consult doctor
